@@ -35,7 +35,7 @@ const lottup = {
   <tr>
     <td width="50%" valign="top">
       <h4>🎁 <a href="https://github.com/Lottup/git-wrapped">git-wrapped</a></h4>
-      <a href="https://github.com/Lottup/git-wrapped"><img src="https://raw.githubusercontent.com/Lottup/git-wrapped/main/assets/example-card.png" width="100%" alt="git-wrapped card" /></a>
+      <a href="https://github.com/Lottup/git-wrapped"><img src="https://raw.githubusercontent.com/Lottup/git-wrapped/main/assets/example-card.png?v=2026" width="100%" alt="git-wrapped card" /></a>
       <sub>Your year in commits — a Spotify-Wrapped-style recap of your git history, plus a shareable card.</sub><br/><br/>
       <code>npx git-wrapped</code><br/><br/>
       <img src="https://img.shields.io/github/stars/Lottup/git-wrapped?style=flat-square&color=ff5a1f&labelColor=0d0f14" />
