@@ -34,9 +34,13 @@ const lottup = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔸 Project 1</h4>
-      <sub>Coming soon — short description of what it does.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/coming_soon-0d0f14?style=flat-square&labelColor=ff5a1f" />
+      <h4>🎁 <a href="https://github.com/Lottup/git-wrapped">git-wrapped</a></h4>
+      <a href="https://github.com/Lottup/git-wrapped"><img src="https://raw.githubusercontent.com/Lottup/git-wrapped/main/assets/example-card.png" width="100%" alt="git-wrapped card" /></a>
+      <sub>Your year in commits — a Spotify-Wrapped-style recap of your git history, plus a shareable card.</sub><br/><br/>
+      <code>npx git-wrapped</code><br/><br/>
+      <img src="https://img.shields.io/github/stars/Lottup/git-wrapped?style=flat-square&color=ff5a1f&labelColor=0d0f14" />
+      <img src="https://img.shields.io/badge/Node.js-0d0f14?style=flat-square&logo=nodedotjs&logoColor=ff5a1f" />
+      <img src="https://img.shields.io/badge/zero_deps-0d0f14?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h4>🔸 Project 2</h4>
