@@ -45,6 +45,12 @@ const lottup = {
 
 <img src="https://img.shields.io/github/stars/Lottup/repo-garden?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/Node.js-0d0f14?style=flat-square&logo=nodedotjs&logoColor=ff5a1f" alt="Node.js" /> <img src="https://img.shields.io/badge/GitHub_Action-0d0f14?style=flat-square&logo=githubactions&logoColor=ff5a1f" alt="GitHub Action" />
 
+### `> garden`
+
+<img src="./assets/garden.svg" width="100%" alt="A live garden grown from the git-wrapped history: each plant is a file, taller for more commits, blooming when recently changed" />
+
+<sub>Grown from the history of git-wrapped by <a href="https://github.com/Lottup/repo-garden">repo-garden</a> and watered every morning by a GitHub Action.</sub>
+
 ### `> stats`
 
 <div align="center">

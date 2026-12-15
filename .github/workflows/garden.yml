@@ -1,0 +1,29 @@
+name: garden
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # every morning; quiet days add no commits
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  garden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the project the garden grows from
+        uses: actions/checkout@v4
+        with:
+          repository: Lottup/git-wrapped
+          path: .garden/git-wrapped
+          fetch-depth: 0
+
+      - uses: Lottup/repo-garden@v1
+        with:
+          path: .garden/git-wrapped
+          output: assets/garden.svg
+          message: 'Water the garden'
