@@ -5,8 +5,8 @@
 <br/>
 
 <a href="https://github.com/Lottup"><img src="https://img.shields.io/badge/-@Lottup-0d0f14?style=for-the-badge&logo=github&logoColor=ff5a1f" /></a>
-<img src="https://img.shields.io/badge/status-a_construir-ff5a1f?style=for-the-badge&labelColor=0d0f14" />
-<img src="https://komarev.com/ghpvc/?username=Lottup&style=for-the-badge&color=ff5a1f&label=visitas" />
+<img src="https://img.shields.io/badge/status-building-ff5a1f?style=for-the-badge&labelColor=0d0f14" />
+<img src="https://komarev.com/ghpvc/?username=Lottup&style=for-the-badge&color=ff5a1f&label=views" />
 
 </div>
 
@@ -16,10 +16,10 @@
 
 ```js
 const lottup = {
-  role:       "Developer & criador",
-  focus:      ["web", "automação", "apps"],
-  learning:   "sempre algo novo",
-  status:     "a montar o portfólio — projetos a chegar 🚀",
+  role:       "Developer & creator",
+  focus:      ["web", "automation", "apps"],
+  learning:   "something new, always",
+  status:     "building my portfolio — projects incoming 🚀",
 };
 ```
 
@@ -29,19 +29,19 @@ const lottup = {
   <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,react,html,css,tailwind,git,vscode,linux,blender&theme=dark&perline=12" />
 </p>
 
-### `> projetos`
+### `> projects`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔸 Projeto 1</h4>
-      <sub>Em breve — descrição curta do que faz.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/em_breve-0d0f14?style=flat-square&labelColor=ff5a1f" />
+      <h4>🔸 Project 1</h4>
+      <sub>Coming soon — short description of what it does.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/coming_soon-0d0f14?style=flat-square&labelColor=ff5a1f" />
     </td>
     <td width="50%" valign="top">
-      <h4>🔸 Projeto 2</h4>
-      <sub>Em breve — descrição curta do que faz.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/em_breve-0d0f14?style=flat-square&labelColor=ff5a1f" />
+      <h4>🔸 Project 2</h4>
+      <sub>Coming soon — short description of what it does.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/coming_soon-0d0f14?style=flat-square&labelColor=ff5a1f" />
     </td>
   </tr>
 </table>
@@ -60,5 +60,5 @@ const lottup = {
 ---
 
 <div align="center">
-  <sub><code>&lt;L/&gt;</code> · feito com café e commits</sub>
+  <sub><code>&lt;L/&gt;</code> · powered by coffee &amp; commits</sub>
 </div>
