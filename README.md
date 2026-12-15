@@ -31,9 +31,9 @@ const lottup = {
 
 ### `> projects`
 
-<a href="https://github.com/Lottup/git-wrapped"><img src="https://raw.githubusercontent.com/Lottup/git-wrapped/main/assets/example-card.png?v=heatmap" width="100%" alt="git-wrapped card: a year of commits drawn as a heatmap, with totals underneath" /></a>
+<a href="https://github.com/Lottup/git-wrapped"><img src="https://raw.githubusercontent.com/Lottup/git-wrapped/main/assets/example-card.png?v=scoped" width="100%" alt="git-wrapped card: a year of commits drawn as a heatmap, with totals underneath" /></a>
 
-**[git-wrapped](https://github.com/Lottup/git-wrapped)** turns your git history into a yearly recap in the terminal and saves a card you can share. Run it with `npx git-wrapped`.
+**[git-wrapped](https://github.com/Lottup/git-wrapped)** turns your git history into a yearly recap in the terminal and saves a card you can share. Run it with `npx @lottup/git-wrapped`.
 
 <img src="https://img.shields.io/github/stars/Lottup/git-wrapped?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/Node.js-0d0f14?style=flat-square&logo=nodedotjs&logoColor=ff5a1f" alt="Node.js" /> <img src="https://img.shields.io/badge/zero_deps-0d0f14?style=flat-square" alt="zero dependencies" />
 
