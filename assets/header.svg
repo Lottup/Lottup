@@ -26,6 +26,7 @@
       .fade{animation:fade 1s ease .2s both}
       .fade2{animation:fade 1s ease 3.8s both}
       @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+      @media (prefers-reduced-motion: reduce){*{animation:none!important}}
     </style>
   </defs>
 
