@@ -37,6 +37,14 @@ const lottup = {
 
 <img src="https://img.shields.io/github/stars/Lottup/git-wrapped?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/Node.js-0d0f14?style=flat-square&logo=nodedotjs&logoColor=ff5a1f" alt="Node.js" /> <img src="https://img.shields.io/badge/zero_deps-0d0f14?style=flat-square" alt="zero dependencies" />
 
+<br/>
+
+<a href="https://github.com/Lottup/repo-garden"><img src="https://raw.githubusercontent.com/Lottup/repo-garden/main/assets/hono.svg" width="100%" alt="repo-garden: a night garden grown from a repository's history, with flowers, cacti, ferns and mushrooms" /></a>
+
+**[repo-garden](https://github.com/Lottup/repo-garden)** grows a garden from your git history. Busy files bloom, forgotten ones wilt, and a GitHub Action keeps it growing in your README. Run it with `npx @lottup/repo-garden`.
+
+<img src="https://img.shields.io/github/stars/Lottup/repo-garden?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/Node.js-0d0f14?style=flat-square&logo=nodedotjs&logoColor=ff5a1f" alt="Node.js" /> <img src="https://img.shields.io/badge/GitHub_Action-0d0f14?style=flat-square&logo=githubactions&logoColor=ff5a1f" alt="GitHub Action" />
+
 ### `> stats`
 
 <div align="center">
