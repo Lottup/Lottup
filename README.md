@@ -47,7 +47,7 @@ const lottup = {
 
 <br/>
 
-**[Lottup AxeOS](https://github.com/Lottup/lottup-axeos)** is my own firmware for the Bitaxe, built on ESP-Miner for people solo mining at home. It ships with an autotune that finds the best frequency and voltage for your chip, and on my Gamma it gave about 15% more useful hashrate. Install it from the browser, no cables needed.
+**[Lottup AxeOS](https://github.com/Lottup/lottup-axeos)** is my own firmware for the Bitaxe, built on ESP-Miner for people solo mining at home. It comes with an autotune tool that finds the best frequency and voltage for your chip, and on my Gamma it gave about 15% more useful hashrate. Install it from the browser, no cables needed.
 
 <img src="https://img.shields.io/github/stars/Lottup/lottup-axeos?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/ESP32-0d0f14?style=flat-square&logo=espressif&logoColor=ff5a1f" alt="ESP32" /> <img src="https://img.shields.io/badge/Python-0d0f14?style=flat-square&logo=python&logoColor=ff5a1f" alt="Python" /> <img src="https://img.shields.io/badge/Bitcoin-0d0f14?style=flat-square&logo=bitcoin&logoColor=ff5a1f" alt="Bitcoin" /> <img src="https://img.shields.io/badge/GPL--3.0-0d0f14?style=flat-square" alt="GPL-3.0" />
 
