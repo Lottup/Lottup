@@ -17,7 +17,7 @@
 ```js
 const lottup = {
   role:       "Developer & creator",
-  focus:      ["web", "automation", "apps"],
+  focus:      ["web", "automation", "apps", "bitcoin"],
   learning:   "something new, always",
   status:     "building in public, one repo at a time",
 };
@@ -44,6 +44,12 @@ const lottup = {
 **[repo-garden](https://github.com/Lottup/repo-garden)** grows a garden from your git history. Busy files bloom, forgotten ones wilt, and a GitHub Action keeps it growing in your README. Run it with `npx @lottup/repo-garden`.
 
 <img src="https://img.shields.io/github/stars/Lottup/repo-garden?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/Node.js-0d0f14?style=flat-square&logo=nodedotjs&logoColor=ff5a1f" alt="Node.js" /> <img src="https://img.shields.io/badge/GitHub_Action-0d0f14?style=flat-square&logo=githubactions&logoColor=ff5a1f" alt="GitHub Action" />
+
+<br/>
+
+**[lottup-axe](https://github.com/Lottup/lottup-axe)** finds the best frequency and voltage for a Bitaxe solo miner. It climbs step by step, watches temperature and power the whole time, and hands you a max hashrate or a max efficiency profile at the end. Plain Python, nothing to install.
+
+<img src="https://img.shields.io/github/stars/Lottup/lottup-axe?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/Python-0d0f14?style=flat-square&logo=python&logoColor=ff5a1f" alt="Python" /> <img src="https://img.shields.io/badge/Bitcoin-0d0f14?style=flat-square&logo=bitcoin&logoColor=ff5a1f" alt="Bitcoin" /> <img src="https://img.shields.io/badge/zero_deps-0d0f14?style=flat-square" alt="zero dependencies" />
 
 ### `> garden`
 
