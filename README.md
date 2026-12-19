@@ -47,9 +47,11 @@ const lottup = {
 
 <br/>
 
-**[Lottup AxeOS](https://github.com/Lottup/lottup-axeos)** is my own firmware for the Bitaxe, built on ESP-Miner for people solo mining at home. Its built-in autotune finds the best frequency and voltage for your chip right on the device, and on my Gamma it gave about 15% more useful hashrate. Install it from the browser, no cables needed.
+<a href="https://github.com/Lottup/lottup-axeos"><img src="https://raw.githubusercontent.com/Lottup/lottup-axeos/main/doc/assets/cover.svg" width="100%" alt="Lottup AxeOS: a solo mining lottery ticket for a Bitaxe Gamma, 1.21 TH/s, odds of a block 1 in 15,000 per year, best share 915.43 M, prize 3.13 BTC" /></a>
 
-<img src="https://img.shields.io/github/stars/Lottup/lottup-axeos?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/ESP32-0d0f14?style=flat-square&logo=espressif&logoColor=ff5a1f" alt="ESP32" /> <img src="https://img.shields.io/badge/Python-0d0f14?style=flat-square&logo=python&logoColor=ff5a1f" alt="Python" /> <img src="https://img.shields.io/badge/Bitcoin-0d0f14?style=flat-square&logo=bitcoin&logoColor=ff5a1f" alt="Bitcoin" /> <img src="https://img.shields.io/badge/GPL--3.0-0d0f14?style=flat-square" alt="GPL-3.0" />
+**[Lottup AxeOS](https://github.com/Lottup/lottup-axeos)** is my own firmware for the Bitaxe, made for solo mining at home. It shows your real odds of finding a block, tunes the chip right on the device (27% more useful hashrate on my Gamma), sends alerts to your phone, checks that a found block would really pay you, and updates itself from GitHub. In English and Portuguese.
+
+<img src="https://img.shields.io/github/stars/Lottup/lottup-axeos?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/ESP32-0d0f14?style=flat-square&logo=espressif&logoColor=ff5a1f" alt="ESP32" /> <img src="https://img.shields.io/badge/Angular-0d0f14?style=flat-square&logo=angular&logoColor=ff5a1f" alt="Angular" /> <img src="https://img.shields.io/badge/Bitcoin-0d0f14?style=flat-square&logo=bitcoin&logoColor=ff5a1f" alt="Bitcoin" /> <img src="https://img.shields.io/badge/GPL--3.0-0d0f14?style=flat-square" alt="GPL-3.0" />
 
 ### `> garden`
 
