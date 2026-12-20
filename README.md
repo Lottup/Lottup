@@ -55,7 +55,7 @@ const lottup = {
 
 <br/>
 
-<a href="https://github.com/Lottup/block-odds"><img src="https://raw.githubusercontent.com/Lottup/block-odds/main/assets/example-card.svg" width="100%" alt="block-odds: a solo mining ticket for a Bitaxe Gamma at 1.2 TH/s, odds of a block this year 1 in 15,000, today 1 in 5,600,000, average wait 15,274 years, prize 3.14 BTC" /></a>
+<a href="https://github.com/Lottup/block-odds"><img src="https://raw.githubusercontent.com/Lottup/block-odds/main/assets/example-card.svg" width="100%" alt="block-odds: a solo mining ticket for a Bitaxe Gamma at 1.2 TH/s, with its odds of a block this year and today, redrawn every Monday" /></a>
 
 **[block-odds](https://github.com/Lottup/block-odds)** shows your real odds of finding a Bitcoin block when you mine solo, from the live network difficulty. Pick your miner to see your chances per day, month and year, the electricity cost next to the expected value, and save a ticket like this one for your README. Try it at [lottup.github.io/block-odds](https://lottup.github.io/block-odds/).
 
