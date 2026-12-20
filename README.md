@@ -65,9 +65,9 @@ const lottup = {
 
 <a href="https://github.com/Lottup/deadwood"><img src="https://raw.githubusercontent.com/Lottup/deadwood/main/assets/demo.png" width="100%" alt="deadwood in a terminal: node-sass and request are dead with a suggestion of what to use instead, escape-html is dormant, and lodash 4.17.15 has known vulnerabilities and should be updated" /></a>
 
-**[deadwood](https://github.com/Lottup/deadwood)** finds the dead, dormant and stale packages in your dependencies: deprecated on npm, archived on GitHub, years without a release, or carrying known vulnerabilities in the version you ship. It suggests what to use instead and fails a pull request that brings in a dead package. Run it with `npx @lottup/deadwood`.
+**[deadwood](https://github.com/Lottup/deadwood)** finds the dead, dormant and stale packages in your npm and Python dependencies: deprecated, archived, years without a release, or carrying known vulnerabilities in the version you ship. It suggests what to use instead and fails a pull request that brings in a dead package. Run it with `npx @lottup/deadwood`.
 
-<img src="https://img.shields.io/github/stars/Lottup/deadwood?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/Node.js-0d0f14?style=flat-square&logo=nodedotjs&logoColor=ff5a1f" alt="Node.js" /> <img src="https://img.shields.io/badge/GitHub_Action-0d0f14?style=flat-square&logo=githubactions&logoColor=ff5a1f" alt="GitHub Action" /> <img src="https://img.shields.io/badge/zero_deps-0d0f14?style=flat-square" alt="zero dependencies" />
+<img src="https://img.shields.io/github/stars/Lottup/deadwood?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/Node.js-0d0f14?style=flat-square&logo=nodedotjs&logoColor=ff5a1f" alt="Node.js" /> <img src="https://img.shields.io/badge/Python-0d0f14?style=flat-square&logo=python&logoColor=ff5a1f" alt="Python" /> <img src="https://img.shields.io/badge/GitHub_Action-0d0f14?style=flat-square&logo=githubactions&logoColor=ff5a1f" alt="GitHub Action" /> <img src="https://img.shields.io/badge/zero_deps-0d0f14?style=flat-square" alt="zero dependencies" />
 
 ### `> garden`
 
