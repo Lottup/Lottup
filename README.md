@@ -53,6 +53,14 @@ const lottup = {
 
 <img src="https://img.shields.io/github/stars/Lottup/lottup-axeos?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/ESP32-0d0f14?style=flat-square&logo=espressif&logoColor=ff5a1f" alt="ESP32" /> <img src="https://img.shields.io/badge/Angular-0d0f14?style=flat-square&logo=angular&logoColor=ff5a1f" alt="Angular" /> <img src="https://img.shields.io/badge/Bitcoin-0d0f14?style=flat-square&logo=bitcoin&logoColor=ff5a1f" alt="Bitcoin" /> <img src="https://img.shields.io/badge/GPL--3.0-0d0f14?style=flat-square" alt="GPL-3.0" />
 
+<br/>
+
+<a href="https://github.com/Lottup/block-odds"><img src="https://raw.githubusercontent.com/Lottup/block-odds/main/assets/example-card.svg" width="100%" alt="block-odds: a solo mining ticket for a Bitaxe Gamma at 1.2 TH/s, odds of a block this year 1 in 15,000, today 1 in 5,600,000, average wait 15,274 years, prize 3.14 BTC" /></a>
+
+**[block-odds](https://github.com/Lottup/block-odds)** shows your real odds of finding a Bitcoin block when you mine solo, from the live network difficulty. Pick your miner to see your chances per day, month and year, the electricity cost next to the expected value, and save a ticket like this one for your README. Try it at [lottup.github.io/block-odds](https://lottup.github.io/block-odds/).
+
+<img src="https://img.shields.io/github/stars/Lottup/block-odds?style=flat-square&color=ff5a1f&labelColor=0d0f14" alt="GitHub stars" /> <img src="https://img.shields.io/badge/GitHub_Pages-0d0f14?style=flat-square&logo=github&logoColor=ff5a1f" alt="GitHub Pages" /> <img src="https://img.shields.io/badge/Bitcoin-0d0f14?style=flat-square&logo=bitcoin&logoColor=ff5a1f" alt="Bitcoin" /> <img src="https://img.shields.io/badge/zero_deps-0d0f14?style=flat-square" alt="zero dependencies" />
+
 ### `> garden`
 
 <img src="./assets/garden.svg" width="100%" alt="A live garden grown from every project on this profile: each plant is a file, taller for more commits, blooming when recently changed" />
