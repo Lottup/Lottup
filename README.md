@@ -55,9 +55,9 @@ const lottup = {
 
 ### `> garden`
 
-<img src="./assets/garden.svg" width="100%" alt="A live garden grown from the git-wrapped history: each plant is a file, taller for more commits, blooming when recently changed" />
+<img src="./assets/garden.svg" width="100%" alt="A live garden grown from every project on this profile: each plant is a file, taller for more commits, blooming when recently changed" />
 
-<sub>Grown from the history of git-wrapped by <a href="https://github.com/Lottup/repo-garden">repo-garden</a> and watered every morning by a GitHub Action.</sub>
+<sub>Grown from every project on this profile by <a href="https://github.com/Lottup/repo-garden">repo-garden</a> and watered every morning by a GitHub Action.</sub>
 
 ### `> stats`
 

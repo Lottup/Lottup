@@ -11,19 +11,36 @@ permissions:
 jobs:
   garden:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch the project the garden grows from
-        uses: actions/checkout@v4
-        with:
-          repository: Lottup/git-wrapped
-          path: .garden/git-wrapped
-          fetch-depth: 0
+      # Every public project of this profile goes into one history, each in its
+      # own folder. Only the owner's commits count, so code inherited from an
+      # upstream project does not crowd out the work done here.
+      - name: Gather every project into one history
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          pip install --quiet git-filter-repo
+          git init -q -b main .garden/all
+          repos=$(gh api --paginate "users/$OWNER/repos?type=owner&per_page=100" \
+            --jq '.[] | select(.fork | not) | select(.archived | not) | .full_name')
+          for full in $repos; do
+            name=${full#*/}
+            git clone -q "https://github.com/$full.git" ".garden/src/$name"
+            python3 -m git_filter_repo --source ".garden/src/$name" --target ".garden/src/$name" \
+              --to-subdirectory-filter "$name" --force --quiet \
+              --commit-callback "if commit.author_name != b'$OWNER': commit.file_changes = []"
+            git -C .garden/all -c user.name=garden -c user.email=garden@localhost \
+              pull -q --no-rebase --allow-unrelated-histories --no-edit "../src/$name" HEAD
+            echo "$full: $(git -C ".garden/src/$name" rev-list --count HEAD) commits"
+          done
 
       - uses: Lottup/repo-garden@v1
         with:
-          path: .garden/git-wrapped
+          path: .garden/all
           output: assets/garden.svg
+          title: ${{ github.repository_owner }}
           message: 'Water the garden'
